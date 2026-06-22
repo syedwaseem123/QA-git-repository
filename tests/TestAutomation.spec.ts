@@ -25,12 +25,13 @@ expect(title).toContain("Logged In Successfully");
 test('TC_03 - Verify Logout button is displayed', async ({ page }) => {
     
   await page.goto('https://practicetestautomation.com/practice-test-login/');
-await page.fill('#username', 'student');
+  await page.fill('#username', 'student');
   await page.fill('#password', 'Password123');
   await page.click('#submit');
 
   await (expect(page.locator('//a[text()="Log out"]'))).toBeVisible();
 });
+
 test('TC_04 - Verify successful login redirects to logged-in page', async ({ page }) => {
   await page.goto('https://practicetestautomation.com/practice-test-login/');
   await page.fill('#username', 'student');
