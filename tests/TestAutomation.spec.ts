@@ -32,6 +32,7 @@ await page.fill('#username', 'student');
 
   await (expect(page.locator('//a[text()="Log out"]'))).toBeVisible();
 });
+
 test('TC_04 - Verify successful login redirects to logged-in page', async ({ page }) => {
   await page.goto('https://practicetestautomation.com/practice-test-login/');
 
