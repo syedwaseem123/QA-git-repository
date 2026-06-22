@@ -17,7 +17,6 @@ await page.goto("https://practicetestautomation.com/practice-test-login/");
 await page.fill('//input[@id="username"]', 'student');
 await page.fill('//input[@id="password"]', 'Password123');
 await page.click('//button[@id="submit"]');
-
 const title = await page.title();
 expect(title).toContain("Logged In Successfully");
 
@@ -32,7 +31,6 @@ await page.fill('#username', 'student');
 
   await (expect(page.locator('//a[text()="Log out"]'))).toBeVisible();
 });
-
 test('TC_04 - Verify successful login redirects to logged-in page', async ({ page }) => {
   await page.goto('https://practicetestautomation.com/practice-test-login/');
 
@@ -42,5 +40,3 @@ test('TC_04 - Verify successful login redirects to logged-in page', async ({ pag
 
   await expect(page).toHaveURL("https://practicetestautomation.com/logged-in-successfully/");
 });
-
-
