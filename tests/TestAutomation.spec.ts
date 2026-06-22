@@ -33,10 +33,8 @@ await page.fill('#username', 'student');
 });
 test('TC_04 - Verify successful login redirects to logged-in page', async ({ page }) => {
   await page.goto('https://practicetestautomation.com/practice-test-login/');
-
   await page.fill('#username', 'student');
   await page.fill('#password', 'Password123');
   await page.click('#submit');
-
   await expect(page).toHaveURL("https://practicetestautomation.com/logged-in-successfully/");
 });
